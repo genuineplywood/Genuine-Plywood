@@ -94,7 +94,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+    <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface overflow-x-hidden">
       {/* SVG filter: converts all logo artwork to solid pure #FFFFFF with zero color shades while removing any white cutout background */}
       <svg className="absolute w-0 h-0 overflow-hidden pointer-events-none" aria-hidden="true">
         <defs>

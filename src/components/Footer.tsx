@@ -8,10 +8,10 @@ interface FooterProps {
 export function Footer({ onNavigate }: FooterProps) {
   return (
     <footer className="bg-espresso-dark text-light-on-primary-container border-t border-light-on-primary/10">
-      <div className="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin py-8 md:py-gutter-xl flex flex-col gap-gutter-lg">
         {/* Line 1: Brand & Quick Quote / Navigation Option above Contact */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-gutter-md">
-          <div className="flex items-center gap-gutter-md">
+          <div className="flex flex-col sm:flex-row items-center text-center sm:text-left gap-3 sm:gap-gutter-md">
             <TimberImage
               src={STITCH_IMAGES.logo}
               alt="Genuine Plywood Industries"
@@ -22,7 +22,7 @@ export function Footer({ onNavigate }: FooterProps) {
               Genuine Plywood Industries · Kashmir · BIS Certified &amp; ISI Standards Compliant
             </span>
           </div>
-          <div className="flex flex-wrap items-center gap-gutter-lg">
+          <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-gutter-lg">
             <a
               href="#products"
               onClick={(e) => {
@@ -57,11 +57,11 @@ export function Footer({ onNavigate }: FooterProps) {
         </div>
 
         {/* Line 2: Direct Contact Line */}
-        <div className="pt-gutter-md border-t border-light-on-primary/10 flex flex-wrap items-center justify-between gap-gutter-md">
+        <div className="pt-gutter-md border-t border-light-on-primary/10 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-gutter-md text-center sm:text-left">
           <span className="font-label text-label-sm uppercase tracking-wider text-light-on-primary-container/75">
             Contact Us
           </span>
-          <div className="flex flex-wrap items-center gap-gutter-lg">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-gutter-lg">
             <a
               href="tel:8899440556"
               className="font-label text-label-md text-light-on-primary-container hover:text-light-on-primary tabular-nums transition-colors duration-150"

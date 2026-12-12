@@ -11,24 +11,24 @@ export function KashmirHeritageSection() {
   return (
     <section
       id="craftsmanship"
-      className="bg-espresso-deep text-light-on-primary py-section-lg relative overflow-hidden"
+      className="bg-espresso-deep text-light-on-primary py-12 md:py-section-lg relative overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-        <div className="lg:col-span-6 flex flex-col gap-gutter-lg">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div className="lg:col-span-6 flex flex-col gap-gutter-md md:gap-gutter-lg">
           <span className="font-label text-label-md uppercase tracking-widest text-accent-warm">
             Kashmir Craftsmanship · Est. 2006
           </span>
           <h2 className="font-display text-display-md-mobile md:text-display-md text-light-on-primary text-balance">
             20 Years of Manufacturing Excellence in Kashmir
           </h2>
-          <p className="font-body text-body-lg text-light-on-primary-container text-pretty">
+          <p className="font-body text-body-md sm:text-body-lg text-light-on-primary-container text-pretty">
             Rooted in the Kashmir Valley for two decades, Genuine Plywood Industries pairs regional timber heritage with BIS-certified manufacturing. Every sheet is conditioned for mountain and coastal climates alike and complies with strict ISI standards.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-gutter-md pt-gutter-sm">
             {HERITAGE_STATS.map((stat) => (
               <div
                 key={stat.label}
-                className="border border-light-on-primary/15 rounded-lg p-gutter-md flex flex-col gap-gutter-xs bg-espresso-dark/60"
+                className="border border-light-on-primary/15 rounded-lg p-4 sm:p-gutter-md flex flex-col gap-gutter-xs bg-espresso-dark/60"
               >
                 <span className="font-headline text-headline-md text-accent-warm tabular-nums">
                   {stat.value}
@@ -46,7 +46,7 @@ export function KashmirHeritageSection() {
             <TimberImage
               src={STITCH_IMAGES.livingJoinery}
               alt="Custom walnut plywood wall paneling, dining table, and built-in architectural cabinetry"
-              className="w-full h-80 object-cover"
+              className="w-full h-60 sm:h-80 object-cover"
               fallbackLabel="Kashmir Architectural Joinery"
               variant="dark"
             />

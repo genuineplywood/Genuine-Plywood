@@ -67,9 +67,9 @@ export function CatalogSection({
   return (
     <section
       id="specifications"
-      className="bg-light-surface-container-low border-y border-light-outline-variant py-section-lg"
+      className="bg-light-surface-container-low border-y border-light-outline-variant py-12 md:py-section-lg"
     >
-      <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin flex flex-col gap-gutter-lg md:gap-gutter-xl">
         {/* Top Heading & Category / View Controls */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
           <div className="flex flex-col gap-gutter-xs">
@@ -96,7 +96,7 @@ export function CatalogSection({
                     type="button"
                     onClick={() => onCategoryChange(key)}
                     aria-pressed={isActive}
-                    className={`px-4 py-2 min-h-[40px] rounded font-label text-label-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
+                    className={`px-3.5 sm:px-4 py-2 min-h-[44px] sm:min-h-[40px] rounded font-label text-label-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
                       isActive
                         ? 'bg-light-primary text-light-on-primary'
                         : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container'
@@ -154,7 +154,7 @@ export function CatalogSection({
                 type="button"
                 onClick={() => onGradeToggle(item.grade)}
                 aria-pressed={isSelected}
-                className={`text-left rounded-lg p-gutter-lg border transition-colors duration-150 flex flex-col gap-gutter-xs cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
+                className={`text-left rounded-lg p-4 sm:p-gutter-lg border transition-colors duration-150 flex flex-col gap-gutter-xs cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
                   isSelected
                     ? 'bg-light-surface-container-lowest border-light-primary ring-1 ring-light-primary shadow-sm'
                     : 'bg-light-surface-container-lowest border-light-outline-variant hover:bg-light-surface-container/60'
@@ -190,7 +190,7 @@ export function CatalogSection({
               type="button"
               onClick={() => onThicknessChange(null)}
               aria-pressed={activeThickness === null}
-              className={`px-3 py-1.5 min-h-[36px] rounded font-mono text-mono-sm transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
+              className={`px-3 py-1.5 min-h-[40px] sm:min-h-[36px] rounded font-mono text-mono-sm transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                 activeThickness === null
                   ? 'bg-light-primary text-light-on-primary'
                   : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container'
@@ -206,7 +206,7 @@ export function CatalogSection({
                   type="button"
                   onClick={() => onThicknessChange(isSelected ? null : thickness)}
                   aria-pressed={isSelected}
-                  className={`px-3 py-1.5 min-h-[36px] rounded font-mono text-mono-sm tabular-nums transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`px-3 py-1.5 min-h-[40px] sm:min-h-[36px] rounded font-mono text-mono-sm tabular-nums transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                     isSelected
                       ? 'bg-light-primary text-light-on-primary'
                       : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container'
@@ -266,9 +266,9 @@ export function CatalogSection({
                   />
                 </div>
 
-                <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+                <div className="p-5 sm:p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
                   <div className="flex flex-col gap-gutter-xs">
-                    <div className="flex items-center gap-2 font-mono text-mono-sm text-light-primary tabular-nums">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-mono text-mono-sm text-light-primary tabular-nums">
                       <span>{item.thickness}</span>
                       <span aria-hidden="true">·</span>
                       <span>{item.category === 'plywood' ? 'Plywood' : 'Pine Board'}</span>
@@ -298,7 +298,7 @@ export function CatalogSection({
                       onClick={() =>
                         onPrefillQuote(item.productLine, item.thickness, item.grade)
                       }
-                      className="inline-flex items-center justify-center px-4 py-2 min-h-[40px] rounded bg-light-primary text-light-on-primary hover:bg-accent transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                      className="inline-flex items-center justify-center px-4 py-2 min-h-[44px] sm:min-h-[40px] rounded bg-light-primary text-light-on-primary hover:bg-accent transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
                     >
                       <span className="font-label text-label-md">Request Quote</span>
                     </button>

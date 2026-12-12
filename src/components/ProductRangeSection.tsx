@@ -23,7 +23,7 @@ function RangeFeatureCard({
           variant="light"
         />
       </div>
-      <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+      <div className="p-5 sm:p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
         <div className="flex flex-col gap-gutter-sm">
           <span className="font-mono text-mono-sm text-light-primary tabular-nums">
             {card.kicker}
@@ -35,14 +35,14 @@ function RangeFeatureCard({
             {card.description}
           </p>
         </div>
-        <div className="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+        <div className="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
           <span className="font-label text-label-md text-light-on-surface-variant">
             {card.footerLabel}
           </span>
           <button
             type="button"
             onClick={() => onSelectRangeAction(card.actionType)}
-            className="inline-flex items-center justify-center px-4 py-2 min-h-[40px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+            className="inline-flex items-center justify-center px-4 py-2 min-h-[44px] sm:min-h-[40px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
           >
             <span className="font-label text-label-md">{card.actionLabel}</span>
           </button>
@@ -54,8 +54,8 @@ function RangeFeatureCard({
 
 export function ProductRangeSection({ onSelectRangeAction }: ProductRangeSectionProps) {
   return (
-    <section id="products" className="max-w-7xl mx-auto px-page-margin py-section-lg">
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+    <section id="products" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin py-12 md:py-section-lg">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg md:mb-gutter-xl">
         <div className="flex flex-col gap-gutter-xs">
           <span className="font-label text-label-md uppercase tracking-widest text-light-primary">
             Our Product Range

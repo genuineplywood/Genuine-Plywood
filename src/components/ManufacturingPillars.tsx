@@ -39,15 +39,15 @@ export function ManufacturingPillars() {
   return (
     <section
       aria-label="Manufacturing Pillars"
-      className="relative z-20 max-w-7xl mx-auto px-page-margin -mt-12 w-full"
+      className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin -mt-8 md:-mt-12 w-full"
     >
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-gutter-md items-stretch">
         {PILLARS.map(({ id, title, description, bgClass, Icon }) => (
           <article
             key={id}
-            className={`${bgClass} text-light-on-primary rounded-lg p-gutter-lg shadow-lg flex flex-col gap-gutter-sm h-full`}
+            className={`${bgClass} text-light-on-primary rounded-lg p-5 sm:p-gutter-lg shadow-lg flex flex-col gap-gutter-sm h-full`}
           >
-            <Icon className="h-8 w-8 text-light-on-primary-container shrink-0" strokeWidth={1.75} aria-hidden="true" />
+            <Icon className="h-7 w-7 sm:h-8 sm:w-8 text-light-on-primary-container shrink-0" strokeWidth={1.75} aria-hidden="true" />
             <h2 className="font-title text-title-lg text-light-on-primary">{title}</h2>
             <p className="font-body text-body-sm text-light-on-primary-container text-pretty">
               {description}

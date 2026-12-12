@@ -126,8 +126,8 @@ export function QuoteSection({ prefill }: QuoteSectionProps) {
   };
 
   return (
-    <section id="quote" className="max-w-7xl mx-auto px-page-margin py-section-lg">
-      <div className="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant shadow-md p-gutter-xl flex flex-col gap-gutter-xl">
+    <section id="quote" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin py-12 md:py-section-lg">
+      <div className="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant shadow-md p-5 sm:p-8 lg:p-gutter-xl flex flex-col gap-gutter-lg md:gap-gutter-xl">
         {/* Quote Header & Form */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
           <div className="lg:col-span-4 flex flex-col gap-gutter-md">
@@ -244,7 +244,7 @@ export function QuoteSection({ prefill }: QuoteSectionProps) {
               <div className="sm:col-span-2 flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
                 <button
                   type="submit"
-                  className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-150 shadow-sm whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-6 py-3 min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-150 shadow-sm whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
                 >
                   <span className="font-label text-label-lg">Submit Quote Request</span>
                 </button>
@@ -286,10 +286,10 @@ export function QuoteSection({ prefill }: QuoteSectionProps) {
           </a>
           <a
             href="mailto:genuineplywood@gmail.com"
-            className="flex items-center gap-gutter-sm text-light-on-surface hover:text-light-primary transition-colors duration-150"
+            className="flex items-center gap-gutter-sm text-light-on-surface hover:text-light-primary transition-colors duration-150 break-all"
           >
             <Mail className="h-5 w-5 text-light-primary shrink-0" aria-hidden="true" />
-            <span className="font-title text-title-md">genuineplywood@gmail.com</span>
+            <span className="font-title text-body-lg sm:text-title-md">genuineplywood@gmail.com</span>
           </a>
           <div className="flex items-center gap-gutter-sm">
             <BadgeCheck className="h-5 w-5 text-light-primary shrink-0" aria-hidden="true" />
