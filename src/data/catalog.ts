@@ -69,18 +69,11 @@ export const APPLICATION_IMAGES = {
 } as const;
 
 export const STITCH_IMAGES = {
-  heroWorkshop:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBESO7t9IvNJJSgg4iOYGOg4y7ums5Vp9GD4enBMMl9XGp0Lc27BjVlXxXh0WlpgyNNnns-95_wTCCMwwIDsgL0R6fv0VzC4MvGAUVgGcDs-HzSNnAsFW9krgA6s_gggKjy43xcKjubEM_9TN6eoJwOgF0iwEcW2vXIiPvCadk8eiCjIkWezOnZ7fzjPw__az4L5spTFk5DWJaLtM_1Svxio41DPUp0C1Q5olWdzBiktwwdcL_BN8M',
-  logo:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCivAXXXQVzcPS_hvFuRuKPQfQiWMqGVLtFYkDj3qREnS4Yw05AtlYS6UQm62PGAMcR8fzHn6KVm0ovFfImqv5wKX6sV4FPq51FYqFvY546IWYkuRh7wTATWya2YgXXdyFlWryO0Oym0J3n-gdcuibbekFYWvDf8EiEn4iqvZ5JaxiWfD_dm3q_gBRV602cO-OYFmhvlhDBbi6CINsY7fE7GkrmCysKA_oCFhiHWVxb1hQgXi5biA',
-  plywoodRange:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBD3Dm2sa86zDlkSGhZ4KJw349-HtYk6uSuXSVU_ifSlRoe5DtNxODBJTYgQ9QckJJS54qpvEVgix3rxdteF3GsQ83ZcLsVTONuJF5b3eIWrFDVI6FU0RHPexg2M907fhLum-YeHP9Z2SZ2w_QHUytFpG8xLSPXEfVoBH9slBrYTS-lf5okrHREvTCWsPzcphT-4JYfQXijmUr2pgeLFlN0pWJG76vA3uikQKLr1D3HwCkkTVtS0WvDrQ4p3dmZ3R4',
-  wardrobesCabinets:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA5RwJGdT-710ec_Cgx-Gp9NgQvSqZ2a5Os8aSve-kFHHjhODCJDnfWpmY0LHI9XKozK4VOvDkVgwwWa17HOHsGx8aBl38gg4G19Skt72MQSSzU3rZUd_AX0B9DEmWcAWBFsxd2ZkMyL0CimJBDZLTi8DSTtvXf8VB-TusziWjK4tYS1aW9GJlAHFUZ-RE8bXLEydyYw_IiHgAZZw5I_MWw7BTyLJCn0anWKmmKdRLzUbjkQZdZJ0NVGHkT8U6HhQ0gLjQEIFY',
-  bedroomFurniture:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBR38aZe2sGtcK4WW4iXRvAq5yaTaLcSJBmrc2HIL16_dpt9zT_oIhVlBKSaP927LYhD1XlY5h41RYnkPsh5rOGoi0ImW5hiDHpKXpQ_MQ_nKfCQ-uYDf-MyuBxrWue3xfPHvsCkTS3M8MnEmPIvi6vpDhs9lIxUAm56EBnrUqpFOzFZZ5-RyetspZR996vH8DNUIRbtgVm96CAyM2OUJXpkRJnWLiwo759BC7oOvIVUDtRx7VHYD6sKfjC3yUqtp9VKMwF',
-  livingJoinery:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBBcyaACwsh4A2ztstDUX27Y3gRbSi5Hrko0PFO993jDxCnm2ouSkerGBHf7EZqCV8QL4t_lbPSl_dXwKATuJVHnIRtQlhfFNfJqBBf9xd9BYyyXDHILNKj76wI8U2hkbnTaZRU7GslkkGndw6nXeX20GQ-FDnLZ26sKpy9Xro8RhyZDTHyCv9jlfjlI3OekbqxwbrHWxV7Cds1Yjkks1Y3fF93WDDU1cqFRhviZVdNdCy_eX1AaaeYdSrs3R2TEMNiuA',
+  heroWorkshop: '/src/assets/images/hero_workshop_1797081263679.jpg',
+  plywoodRange: '/src/assets/images/plywood_sheets_range_1797081265368.jpg',
+  wardrobesCabinets: '/src/assets/images/wardrobes_cabinets_bwr_1797081264053.jpg',
+  bedroomFurniture: '/src/assets/images/bedroom_platform_furniture_1797081264205.jpg',
+  livingJoinery: '/src/assets/images/kashmir_living_joinery_1797081267256.jpg',
 } as const;
 
 export const PLYWOOD_THICKNESSES = ['6mm', '8mm', '10mm', '12mm', '16mm', '18mm', '19mm'] as const;

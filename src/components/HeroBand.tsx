@@ -37,14 +37,8 @@ export function HeroBand({ onNavigate }: HeroBandProps) {
               e.preventDefault();
               handleLinkClick('top');
             }}
-            className="flex flex-col items-center text-center gap-1.5 py-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-warm rounded"
+            className="flex flex-col items-center text-center py-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-warm rounded"
           >
-            <TimberImage
-              src={STITCH_IMAGES.logo}
-              alt="Genuine Plywood Industries Logo"
-              className="h-11 w-auto object-contain logo-white-hd"
-              variant="logo"
-            />
             <span className="font-headline text-title-lg text-light-on-primary leading-tight text-balance">
               Genuine Plywood Industries
             </span>
@@ -70,14 +64,8 @@ export function HeroBand({ onNavigate }: HeroBandProps) {
               e.preventDefault();
               handleLinkClick('top');
             }}
-            className="flex items-center gap-gutter-md whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-warm rounded"
+            className="flex items-center whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-warm rounded"
           >
-            <TimberImage
-              src={STITCH_IMAGES.logo}
-              alt="Genuine Plywood Industries Logo"
-              className="h-11 w-auto object-contain logo-white-hd"
-              variant="logo"
-            />
             <span className="font-headline text-title-lg text-light-on-primary leading-tight whitespace-nowrap shrink-0">
               Genuine Plywood Industries
             </span>

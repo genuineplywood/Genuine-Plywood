@@ -1,6 +1,3 @@
-import { STITCH_IMAGES } from '../data/catalog';
-import { TimberImage } from './TimberImage';
-
 interface FooterProps {
   onNavigate: (sectionId: string) => void;
 }
@@ -11,13 +8,7 @@ export function Footer({ onNavigate }: FooterProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-page-margin py-8 md:py-gutter-xl flex flex-col gap-gutter-lg">
         {/* Line 1: Brand & Quick Quote / Navigation Option above Contact */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-gutter-md">
-          <div className="flex flex-col sm:flex-row items-center text-center sm:text-left gap-3 sm:gap-gutter-md">
-            <TimberImage
-              src={STITCH_IMAGES.logo}
-              alt="Genuine Plywood Industries"
-              className="h-9 w-auto object-contain logo-white-hd"
-              variant="logo"
-            />
+          <div className="flex items-center text-center md:text-left">
             <span className="font-body text-body-sm text-light-on-primary-container">
               Genuine Plywood Industries · Kashmir · BIS Certified &amp; ISI Standards Compliant
             </span>

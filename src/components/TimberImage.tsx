@@ -6,7 +6,7 @@ interface TimberImageProps {
   alt: string;
   className?: string;
   fallbackLabel?: string;
-  variant?: 'dark' | 'light' | 'logo';
+  variant?: 'dark' | 'light';
 }
 
 export function TimberImage({
@@ -19,16 +19,6 @@ export function TimberImage({
   const [hasError, setHasError] = useState(false);
 
   if (hasError) {
-    if (variant === 'logo') {
-      return (
-        <div
-          className="inline-flex h-10 w-10 items-center justify-center rounded border border-white/40 text-white shrink-0"
-          aria-label={alt}
-        >
-          <Layers className="h-5 w-5" aria-hidden="true" />
-        </div>
-      );
-    }
 
     return (
       <div

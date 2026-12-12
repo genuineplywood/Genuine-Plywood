@@ -95,24 +95,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface overflow-x-hidden">
-      {/* SVG filter: converts all logo artwork to solid pure #FFFFFF with zero color shades while removing any white cutout background */}
-      <svg className="absolute w-0 h-0 overflow-hidden pointer-events-none" aria-hidden="true">
-        <defs>
-          <filter id="gpi-white-logo-filter" colorInterpolationFilters="sRGB">
-            <feColorMatrix
-              type="matrix"
-              values="0 0 0 0 1
-                      0 0 0 0 1
-                      0 0 0 0 1
-                      -0.6 -0.6 -0.6 1.75 0"
-            />
-            <feComponentTransfer>
-              <feFuncA type="linear" slope="3.2" intercept="-0.25" />
-            </feComponentTransfer>
-          </filter>
-        </defs>
-      </svg>
-
       <HeroBand onNavigate={scrollToSection} />
       <ManufacturingPillars />
 
