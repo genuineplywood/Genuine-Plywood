@@ -1,0 +1,6 @@
+{
+  "name": "Genuine Plywood Industries",
+  "description": "Kashmir's finest BIS-certified, ISI-compliant plywood (6mm to 19mm) and solid pine boards (19mm to 25mm) in MR, BWR, and BWP grades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
